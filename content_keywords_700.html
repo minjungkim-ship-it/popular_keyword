@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"/>
+  <title>주간 인기 키워드 콘텐츠 — 700px</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Apple SD Gothic Neo', sans-serif;
+    }
+
+    .card {
+      width: 700px;
+      background: #f4f4f4;
+      border-radius: 20px;
+      padding: 36px 44px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      border: 1px solid rgba(0,0,0,0.08);
+    }
+
+    /* 헤더 */
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .icon-wrap {
+      width: 48px; height: 48px;
+      border-radius: 14px;
+      background: rgba(0,0,0,0.05);
+      border: 1px solid rgba(0,0,0,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+
+    .title-text {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .label {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 13px; font-weight: 600;
+      color: rgba(0,0,0,0.40);
+      letter-spacing: 0.2px;
+    }
+    .dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: #FF4F7B;
+      flex-shrink: 0;
+      animation: blink 1.4s ease-in-out infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    .main-title {
+      font-size: 22px; font-weight: 800;
+      color: rgba(0,0,0,0.85);
+      letter-spacing: -0.5px;
+      line-height: 1;
+    }
+
+    .week-badge {
+      display: inline-flex; align-items: center;
+      background: rgba(255,79,123,0.15);
+      border: 1px solid rgba(255,79,123,0.30);
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 13px; font-weight: 600;
+      color: #FF4F7B;
+      white-space: nowrap;
+    }
+
+    /* 구분선 */
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: rgba(255,255,255,0.07);
+    }
+
+    /* 키워드 태그 영역 */
+    .keywords-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .kw-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      width: fit-content;
+      background: rgba(255,79,123,0.08);
+      border: 1px solid rgba(255,79,123,0.25);
+      border-radius: 50px;
+      padding: 10px 20px;
+      font-size: 17px; font-weight: 700;
+      color: #FF4F7B;
+      letter-spacing: -0.3px;
+      cursor: default;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+    .kw-tag:hover {
+      background: rgba(255,79,123,0.15);
+      border-color: rgba(255,79,123,0.40);
+      color: #FF4F7B;
+    }
+    .kw-num {
+      font-size: 12px; font-weight: 600;
+      color: rgba(255,79,123,0.6);
+    }
+
+    /* 하단 */
+    .footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .footer-text {
+      font-size: 13px;
+      color: rgba(255,255,255,0.28);
+    }
+    .footer-date {
+      font-size: 13px; font-weight: 700;
+      color: rgba(255,255,255,0.28);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+
+    <div class="header">
+      <div class="title-wrap">
+        <div class="icon-wrap">⭐</div>
+        <div class="title-text">
+          <span class="label"><span class="dot"></span>Weekly Keyword</span>
+          <span class="main-title">2026년 6월 1주차 인기 키워드</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="keywords-wrap">
+      <span class="kw-tag">반팔</span>
+      <span class="kw-tag">가방</span>
+      <span class="kw-tag">바지</span>
+      <span class="kw-tag">원피스</span>
+      <span class="kw-tag">후드집업</span>
+      <span class="kw-tag">팔찌</span>
+      <span class="kw-tag">폰케이스</span>
+      <span class="kw-tag">롱슬리브</span>
+      <span class="kw-tag">반지</span>
+    </div>
+
+
+  </div>
+</body>
+</html>
